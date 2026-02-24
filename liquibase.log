@@ -1,0 +1,41 @@
+fev. 24, 2026 3:20:57 PM liquibase.changelog
+INFO: Reading resource: db/changelog/migrations/db.changelog-1.sql
+fev. 24, 2026 3:20:57 PM liquibase.changelog
+INFO: Reading resource: db/changelog/migrations/db.changelog-2.sql
+fev. 24, 2026 3:20:57 PM liquibase.changelog
+INFO: Reading resource: db/changelog/migrations/db.changelog-3.sql
+fev. 24, 2026 3:20:57 PM liquibase.changelog
+INFO: Reading resource: db/changelog/migrations/db.changelog-4.sql
+fev. 24, 2026 3:20:57 PM liquibase.changelog
+INFO: Reading resource: db/changelog/migrations/db.changelog-5.sql
+fev. 24, 2026 3:20:57 PM liquibase.changelog
+INFO: Reading from `board-tarefas`.DATABASECHANGELOG
+Database is up to date, no changesets to execute
+fev. 24, 2026 3:20:57 PM liquibase.changelog
+INFO: Reading from `board-tarefas`.DATABASECHANGELOG
+
+UPDATE SUMMARY
+Run:                          0
+Previously run:               5
+Filtered out:                 0
+-------------------------------
+Total change sets:            5
+
+fev. 24, 2026 3:20:57 PM liquibase.util
+INFO: UPDATE SUMMARY
+fev. 24, 2026 3:20:57 PM liquibase.util
+INFO: Run:                          0
+fev. 24, 2026 3:20:57 PM liquibase.util
+INFO: Previously run:               5
+fev. 24, 2026 3:20:57 PM liquibase.util
+INFO: Filtered out:                 0
+fev. 24, 2026 3:20:57 PM liquibase.util
+INFO: -------------------------------
+fev. 24, 2026 3:20:57 PM liquibase.util
+INFO: Total change sets:            5
+fev. 24, 2026 3:20:57 PM liquibase.util
+INFO: Update summary generated
+fev. 24, 2026 3:20:57 PM liquibase.lockservice
+INFO: Successfully released change log lock
+fev. 24, 2026 3:20:58 PM liquibase.command
+INFO: Command execution complete
